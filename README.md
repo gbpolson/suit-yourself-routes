@@ -5,6 +5,10 @@
 **Routes, customers and billing in one place, for businesses that go to the customer.**
 Made by Suit Yourself Solutions (Blake Polson).
 
+### [▶ Open the live demo](https://presence-center.vercel.app/demo/roxjuwvEd3mQy3g6xzemh_Cz)
+
+No sign-in. Press **Open the demo** to look around as the office of a made-up company. Visitors share it, and it starts fresh each day.
+
 ![The office dashboard: revenue, who owes, driver notes, missed stops and new leads](screenshots/dashboard.png)
 
 > Everything shown here is made up: the company, customers, addresses and invoices.
